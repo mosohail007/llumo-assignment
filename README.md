@@ -1,9 +1,4 @@
-# LLUMO AI - Full Stack JS Assignment
 
-This repository contains the completed assignment for the **Junior SDE - Full Stack JS** position at **LLUMO AI**.  
-All required tasks and the optional task have been implemented successfully.
-
----
 
 ## 🚀 Features Implemented
 
